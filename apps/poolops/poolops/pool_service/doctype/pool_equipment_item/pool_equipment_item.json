@@ -1,0 +1,68 @@
+{
+  "doctype": "DocType",
+  "name": "Pool Equipment Item",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "equipment_type",
+    "brand",
+    "model",
+    "serial_number",
+    "installed_on",
+    "status",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "equipment_type",
+      "label": "Equipment Type",
+      "fieldtype": "Select",
+      "options": "Pump\nFilter\nHeater\nSalt Cell\nChlorinator\nCleaner\nOther",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "brand",
+      "label": "Brand",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "model",
+      "label": "Model",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "serial_number",
+      "label": "Serial Number",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "installed_on",
+      "label": "Installed On",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Operational\nNeeds Service\nOut of Service\nRemoved",
+      "default": "Operational",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 0,
+  "is_submittable": 0
+}

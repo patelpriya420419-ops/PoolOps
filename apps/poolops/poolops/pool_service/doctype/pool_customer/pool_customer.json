@@ -1,0 +1,142 @@
+{
+  "doctype": "DocType",
+  "name": "Pool Customer",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "customer_name",
+    "status",
+    "contact_section",
+    "email",
+    "phone",
+    "address_section",
+    "address_line_1",
+    "address_line_2",
+    "suburb",
+    "state",
+    "postcode",
+    "notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "customer_name",
+      "label": "Customer Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Active\nInactive\nLead",
+      "default": "Active",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "contact_section",
+      "label": "Contact",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "email",
+      "label": "Email",
+      "fieldtype": "Data",
+      "options": "Email",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "phone",
+      "label": "Phone",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "address_section",
+      "label": "Service Address",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "address_line_1",
+      "label": "Address Line 1",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "address_line_2",
+      "label": "Address Line 2",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "suburb",
+      "label": "Suburb",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "postcode",
+      "label": "Postcode",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "PoolOps Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "PoolOps Dispatcher",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "PoolOps Technician",
+      "read": 1
+    },
+    {
+      "role": "PoolOps Accounts",
+      "read": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "is_submittable": 0,
+  "autoname": "field:customer_name",
+  "title_field": "customer_name",
+  "search_fields": "customer_name,email,phone"
+}

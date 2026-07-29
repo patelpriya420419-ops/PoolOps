@@ -1,0 +1,17 @@
+{
+  "doctype": "Report",
+  "name": "Technician Service Summary",
+  "module": "Pool Service",
+  "ref_doctype": "Service Visit",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "disabled": 0,
+  "roles": [
+    {
+      "role": "PoolOps Manager"
+    },
+    {
+      "role": "PoolOps Dispatcher"
+    }
+  ]
+}

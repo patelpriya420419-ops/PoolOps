@@ -1,0 +1,148 @@
+{
+  "doctype": "DocType",
+  "name": "Service Plan",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "plan_name",
+    "customer",
+    "pool",
+    "technician",
+    "schedule_section",
+    "frequency",
+    "preferred_weekday",
+    "start_date",
+    "next_service_date",
+    "service_fee",
+    "active",
+    "instructions"
+  ],
+  "fields": [
+    {
+      "fieldname": "plan_name",
+      "label": "Plan Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Pool Customer",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "pool",
+      "label": "Pool",
+      "fieldtype": "Link",
+      "options": "Pool",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "technician",
+      "label": "Technician",
+      "fieldtype": "Link",
+      "options": "Pool Technician",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "schedule_section",
+      "label": "Schedule",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "frequency",
+      "label": "Frequency",
+      "fieldtype": "Select",
+      "options": "Weekly\nFortnightly\nMonthly",
+      "default": "Weekly",
+      "reqd": 1
+    },
+    {
+      "fieldname": "preferred_weekday",
+      "label": "Preferred Weekday",
+      "fieldtype": "Select",
+      "options": "Monday\nTuesday\nWednesday\nThursday\nFriday\nSaturday\nSunday"
+    },
+    {
+      "fieldname": "start_date",
+      "label": "Start Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "next_service_date",
+      "label": "Next Service Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "service_fee",
+      "label": "Service Fee",
+      "fieldtype": "Currency",
+      "default": 0
+    },
+    {
+      "fieldname": "active",
+      "label": "Active",
+      "fieldtype": "Check",
+      "default": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "instructions",
+      "label": "Service Instructions",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "PoolOps Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "PoolOps Dispatcher",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1
+    },
+    {
+      "role": "PoolOps Technician",
+      "read": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "is_submittable": 0,
+  "autoname": "PLAN-.#####",
+  "title_field": "plan_name"
+}

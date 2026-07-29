@@ -1,0 +1,50 @@
+{
+  "doctype": "DocType",
+  "name": "Visit Consumable",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "item_name",
+    "quantity",
+    "unit_cost",
+    "amount"
+  ],
+  "fields": [
+    {
+      "fieldname": "item_name",
+      "label": "Item",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "quantity",
+      "label": "Quantity",
+      "fieldtype": "Float",
+      "default": 1,
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "unit_cost",
+      "label": "Unit Cost",
+      "fieldtype": "Currency",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "in_list_view": 1
+    }
+  ],
+  "permissions": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 0,
+  "is_submittable": 0
+}

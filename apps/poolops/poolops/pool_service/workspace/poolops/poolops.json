@@ -1,0 +1,126 @@
+{
+  "doctype": "Workspace",
+  "name": "PoolOps",
+  "label": "PoolOps",
+  "title": "PoolOps",
+  "module": "Pool Service",
+  "public": 1,
+  "is_hidden": 0,
+  "icon": "tool",
+  "content": "[{\"id\":\"header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">PoolOps</span>\",\"col\":12}},{\"id\":\"shortcuts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Service Visits\",\"col\":3}},{\"id\":\"metrics-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"scheduled-visits-card\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Scheduled Service Visits\",\"col\":4}},{\"id\":\"unpaid-invoices-card\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Unpaid Pool Invoices\",\"col\":4}},{\"id\":\"charts-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"service-visits-chart\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Service Visits Activity\",\"col\":6}},{\"id\":\"quick-lists-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"scheduled-visits-list\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Scheduled Visits\",\"col\":6}},{\"id\":\"links-spacer\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"pool-operations-card\",\"type\":\"card\",\"data\":{\"card_name\":\"Pool Operations\",\"col\":4}}]",
+  "shortcuts": [
+    {
+      "label": "Service Visits",
+      "type": "DocType",
+      "link_to": "Service Visit"
+    },
+    {
+      "label": "Customers",
+      "type": "DocType",
+      "link_to": "Pool Customer"
+    },
+    {
+      "label": "Pools",
+      "type": "DocType",
+      "link_to": "Pool"
+    },
+    {
+      "label": "Invoices",
+      "type": "DocType",
+      "link_to": "Pool Invoice"
+    },
+    {
+      "label": "Technician Summary",
+      "type": "Report",
+      "link_to": "Technician Service Summary",
+      "doc_view": "Report"
+    }
+  ],
+  "links": [
+    {
+      "type": "Card Break",
+      "label": "Pool Operations",
+      "icon": "tool",
+      "description": "Manage pool customers, assets, service work and reporting.",
+      "hidden": 0,
+      "link_count": 6
+    },
+    {
+      "type": "Link",
+      "label": "Service Visits",
+      "link_type": "DocType",
+      "link_to": "Service Visit",
+      "hidden": 0,
+      "onboard": 0
+    },
+    {
+      "type": "Link",
+      "label": "Customers",
+      "link_type": "DocType",
+      "link_to": "Pool Customer",
+      "hidden": 0,
+      "onboard": 0
+    },
+    {
+      "type": "Link",
+      "label": "Pools",
+      "link_type": "DocType",
+      "link_to": "Pool",
+      "hidden": 0,
+      "onboard": 0
+    },
+    {
+      "type": "Link",
+      "label": "Invoices",
+      "link_type": "DocType",
+      "link_to": "Pool Invoice",
+      "hidden": 0,
+      "onboard": 0
+    },
+    {
+      "type": "Link",
+      "label": "Technician Summary",
+      "link_type": "Report",
+      "link_to": "Technician Service Summary",
+      "hidden": 0,
+      "onboard": 0
+    }
+  ],
+  "charts": [
+    {
+      "chart_name": "Service Visits Activity",
+      "label": "Service Visits Activity"
+    }
+  ],
+  "number_cards": [
+    {
+      "number_card_name": "Scheduled Service Visits",
+      "label": "Scheduled Visits"
+    },
+    {
+      "number_card_name": "Unpaid Pool Invoices",
+      "label": "Unpaid Invoices"
+    }
+  ],
+  "quick_lists": [
+    {
+      "document_type": "Service Visit",
+      "label": "Scheduled Visits",
+      "quick_list_filter": "[[\"status\",\"=\",\"Scheduled\"]]"
+    }
+  ],
+  "roles": [
+    {
+      "role": "PoolOps Manager"
+    },
+    {
+      "role": "PoolOps Dispatcher"
+    },
+    {
+      "role": "PoolOps Technician"
+    },
+    {
+      "role": "PoolOps Accounts"
+    }
+  ]
+}

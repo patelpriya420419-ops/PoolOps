@@ -1,0 +1,62 @@
+{
+  "doctype": "DocType",
+  "name": "Chemical Reading",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "parameter",
+    "reading",
+    "unit",
+    "target_min",
+    "target_max",
+    "within_range"
+  ],
+  "fields": [
+    {
+      "fieldname": "parameter",
+      "label": "Parameter",
+      "fieldtype": "Select",
+      "options": "pH\nFree Chlorine\nTotal Chlorine\nAlkalinity\nCalcium Hardness\nCyanuric Acid\nSalt\nTemperature",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "reading",
+      "label": "Reading",
+      "fieldtype": "Float",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "unit",
+      "label": "Unit",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "target_min",
+      "label": "Target Min",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "target_max",
+      "label": "Target Max",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "within_range",
+      "label": "Within Range",
+      "fieldtype": "Check",
+      "read_only": 1,
+      "in_list_view": 1
+    }
+  ],
+  "permissions": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 0,
+  "is_submittable": 0
+}

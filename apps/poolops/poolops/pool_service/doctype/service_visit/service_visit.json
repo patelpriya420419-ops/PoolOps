@@ -1,0 +1,183 @@
+{
+  "doctype": "DocType",
+  "name": "Service Visit",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "service_plan",
+    "customer",
+    "pool",
+    "technician",
+    "scheduled_date",
+    "status",
+    "visit_details",
+    "started_at",
+    "completed_at",
+    "water_temperature",
+    "consumables",
+    "service_fee",
+    "consumables_total",
+    "total_charge",
+    "technician_notes",
+    "customer_signature"
+  ],
+  "fields": [
+    {
+      "fieldname": "service_plan",
+      "label": "Service Plan",
+      "fieldtype": "Link",
+      "options": "Service Plan"
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Pool Customer",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "pool",
+      "label": "Pool",
+      "fieldtype": "Link",
+      "options": "Pool",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "technician",
+      "label": "Technician",
+      "fieldtype": "Link",
+      "options": "Pool Technician",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "scheduled_date",
+      "label": "Scheduled Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Scheduled\nIn Progress\nCompleted\nOverdue\nCancelled",
+      "default": "Scheduled",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "visit_details",
+      "label": "Visit Details",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "started_at",
+      "label": "Started At",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "completed_at",
+      "label": "Completed At",
+      "fieldtype": "Datetime",
+      "read_only": 1
+    },
+    {
+      "fieldname": "water_temperature",
+      "label": "Water Temperature (\u00b0C)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "consumables",
+      "label": "Consumables",
+      "fieldtype": "Table",
+      "options": "Visit Consumable"
+    },
+    {
+      "fieldname": "service_fee",
+      "label": "Service Fee",
+      "fieldtype": "Currency",
+      "default": 0
+    },
+    {
+      "fieldname": "consumables_total",
+      "label": "Consumables Total",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "total_charge",
+      "label": "Total Charge",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "technician_notes",
+      "label": "Technician Notes",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "customer_signature",
+      "label": "Customer Signature",
+      "fieldtype": "Attach Image"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "PoolOps Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "PoolOps Dispatcher",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1
+    },
+    {
+      "role": "PoolOps Technician",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1
+    },
+    {
+      "role": "PoolOps Accounts",
+      "read": 1,
+      "report": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "is_submittable": 0,
+  "autoname": "SV-.#####",
+  "title_field": "pool",
+  "search_fields": "customer,pool,technician"
+}

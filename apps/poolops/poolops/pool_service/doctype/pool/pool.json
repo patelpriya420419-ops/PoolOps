@@ -1,0 +1,153 @@
+{
+  "doctype": "DocType",
+  "name": "Pool",
+  "module": "Pool Service",
+  "custom": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "engine": "InnoDB",
+  "field_order": [
+    "pool_name",
+    "customer",
+    "status",
+    "pool_type",
+    "sanitiser_type",
+    "dimensions_section",
+    "length_metres",
+    "width_metres",
+    "average_depth_metres",
+    "volume_litres",
+    "equipment_section",
+    "equipment",
+    "access_notes"
+  ],
+  "fields": [
+    {
+      "fieldname": "pool_name",
+      "label": "Pool Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Pool Customer",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Active\nInactive\nRenovation",
+      "default": "Active",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "pool_type",
+      "label": "Pool Type",
+      "fieldtype": "Select",
+      "options": "Residential\nCommercial\nSpa\nOther"
+    },
+    {
+      "fieldname": "sanitiser_type",
+      "label": "Sanitiser Type",
+      "fieldtype": "Select",
+      "options": "Chlorine\nSalt Water\nMineral\nOther"
+    },
+    {
+      "fieldname": "dimensions_section",
+      "label": "Dimensions",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "length_metres",
+      "label": "Length (m)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "width_metres",
+      "label": "Width (m)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "average_depth_metres",
+      "label": "Average Depth (m)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "volume_litres",
+      "label": "Volume (L)",
+      "fieldtype": "Float",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "equipment_section",
+      "label": "Equipment",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "equipment",
+      "label": "Equipment",
+      "fieldtype": "Table",
+      "options": "Pool Equipment Item"
+    },
+    {
+      "fieldname": "access_notes",
+      "label": "Access Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "PoolOps Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "PoolOps Dispatcher",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "PoolOps Technician",
+      "read": 1
+    },
+    {
+      "role": "PoolOps Accounts",
+      "read": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "is_submittable": 0,
+  "autoname": "field:pool_name",
+  "title_field": "pool_name",
+  "search_fields": "pool_name,customer"
+}

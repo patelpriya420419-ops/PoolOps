@@ -1,0 +1,10 @@
+{
+ "db_name": "_098997f2f0ef4583",
+ "db_password": "GEQZuTnj0ZwjkNxF",
+ "db_type": "mariadb",
+ "db_user": "_098997f2f0ef4583",
+ "installed_apps": [
+  "frappe",
+  "poolops"
+ ]
+}
